@@ -18,6 +18,7 @@ RUN jenkins-plugin-cli --plugins \
 reverse-proxy-auth-plugin \
 workflow-aggregator \
 pipeline-stage-view \
+pipeline-graph-view \
 docker-workflow \
 xunit \
 http_request \
