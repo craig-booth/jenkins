@@ -20,6 +20,7 @@ workflow-aggregator \
 pipeline-stage-view \
 pipeline-graph-view \
 docker-workflow \
+coverage \
 xunit \
 http_request \
 github \
